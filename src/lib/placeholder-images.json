@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-avatar-1",
+      "description": "A smiling farmer wearing a turban",
+      "imageUrl": "https://images.unsplash.com/photo-1646801696611-6fc407471380?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYW4lMjBmYXJtZXJ8ZW58MHx8fHwxNzYyMzY1MzQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man farmer"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "A trader in a marketplace",
+      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIzMzEzMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "banana-listing-1",
+      "description": "A bunch of green bananas on a tree",
+      "imageUrl": "https://images.unsplash.com/photo-1653481006809-bbad9630bd6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYW5hbmElMjBwbGFudGF0aW9ufGVufDB8fHx8MTc2MjM2NTM0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "banana plantation"
+    },
+    {
+      "id": "banana-listing-2",
+      "description": "A crate of ripe yellow bananas",
+      "imageUrl": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5hbmElMjBmcnVpdHxlbnwwfHx8fDE3NjIyNzMxMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "banana fruit"
+    },
+    {
+      "id": "banana-listing-3",
+      "description": "Close up of a hand holding a single banana",
+      "imageUrl": "https://images.unsplash.com/photo-1693168057717-56c81308a680?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiYW5hbmElMjBoYW5kfGVufDB8fHx8MTc2MjM2NTM0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "banana hand"
+    },
+    {
+      "id": "banana-listing-4",
+      "description": "A field of banana trees",
+      "imageUrl": "https://images.unsplash.com/photo-1621760010577-384baf0ca724?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYW5hbmElMjBmYXJtfGVufDB8fHx8MTc2MjM2NTM0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "banana farm"
+    }
+  ]
 }
